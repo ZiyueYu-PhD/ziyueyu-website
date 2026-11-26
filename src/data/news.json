@@ -1,5 +1,25 @@
 [
   {
+    "id": 7,
+    "date": "2026-11",
+    "tag": "talk",
+    "title_en": "Presented at APS DFD 2026 in Orlando",
+    "title_zh": "在 APS DFD 2026（奥兰多）作报告",
+    "body_en": "Gave a talk, \"Two-way coupling in active suspensions suppresses particle accumulation and induces non-monotonic flow stabilization\" (Z. Yu & L. Fang), at the 79th Annual Meeting of the APS Division of Fluid Dynamics in Orlando, FL (session A12, November 22, 2026).",
+    "body_zh": "在美国物理学会流体力学分会第 79 届年会（APS DFD 2026，佛罗里达州奥兰多）上作报告：《活性悬浮液中的双向耦合抑制颗粒聚集并诱导非单调的流动稳定化》（Z. Yu, L. Fang），分会场 A12，2026 年 11 月 22 日。",
+    "link": "https://dfd-meeting.aps.org/dfd/2026/events/A12/9"
+  },
+  {
+    "id": 6,
+    "date": "2026-11",
+    "tag": "paper",
+    "title_en": "Preprint posted on arXiv: two-way coupling in active suspensions",
+    "title_zh": "预印本发布于 arXiv：活性悬浮液中的双向耦合",
+    "body_en": "\"Two-Way Coupling in Active Suspensions Suppresses Mobility-Selective Accumulation and Induces Non-Monotonic Flow Stabilization\" (Z. Yu, A. M. Wu & L. Fang) is now available on arXiv (arXiv:2607.02745).",
+    "body_zh": "《活性悬浮液中的双向耦合抑制迁移率选择性聚集并诱导非单调的流动稳定化》（Z. Yu, A. M. Wu, L. Fang）已发布于 arXiv（arXiv:2607.02745）。",
+    "link": "https://arxiv.org/abs/2607.02745"
+  },
+  {
     "id": 5,
     "date": "2026-10",
     "tag": "paper",

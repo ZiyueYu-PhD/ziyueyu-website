@@ -1,18 +1,22 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Two-Way Coupling in Active Suspensions"
-description: "Across 85 experiments with live swimmers, finite loading suppresses LCS accumulation and the swimmers' back-reaction can both disrupt and reinforce the flow's transport skeleton."
-eyebrow: "Program · Manuscript being finalized"
-eyebrow_zh: "研究项目 · 论文定稿中"
+description: "With live swimmers in a structured flow, higher loading erases mobility-selective LCS accumulation, and the swimmers' back-reaction can both disrupt and stabilize the flow's transport skeleton."
+eyebrow: "Program · Submitted to Physical Review Fluids"
+eyebrow_zh: "研究项目 · 已投稿 Physical Review Fluids"
 ---
 
-<h1 data-lang="en">Two-Way Coupling in Active Suspensions Suppresses Particle Accumulation and Induces Non-Monotonic Flow Stabilization</h1>
+<h1 data-lang="en">Two-Way Coupling in Active Suspensions Suppresses Mobility-Selective Accumulation and Induces Non-Monotonic Flow Stabilization</h1>
 
-<h1 data-lang="zh">活性悬浮液中的双向耦合抑制颗粒聚集并诱导非单调的流动稳定化</h1>
+<h1 data-lang="zh">活性悬浮液中的双向耦合抑制迁移率选择性聚集并诱导非单调的流动稳定化</h1>
 
-<p data-lang="en"><strong>Ziyue Yu, Miyi Wu, Lei Fang</strong> — Manuscript being finalized (<em>Physical Review Fluids</em>)</p>
+<p data-lang="en"><strong>Ziyue Yu, Aineo M. Wu, Lei Fang</strong> — Submitted to <em>Physical Review Fluids</em> · arXiv:2607.02745 [physics.flu-dyn] (2026)</p>
 
-<p data-lang="zh"><strong>Ziyue Yu, Miyi Wu, Lei Fang</strong> — 论文定稿中（<em>Physical Review Fluids</em>）</p>
+<p data-lang="zh"><strong>Ziyue Yu, Aineo M. Wu, Lei Fang</strong> — 已投稿 <em>Physical Review Fluids</em> · arXiv:2607.02745 [physics.flu-dyn]（2026）</p>
+
+<p data-lang="en"><a href="https://arxiv.org/abs/2607.02745" target="_blank" rel="noopener noreferrer">arXiv abstract ↗</a> · <a href="https://arxiv.org/pdf/2607.02745" target="_blank" rel="noopener noreferrer">PDF ↗</a> · <a href="https://arxiv.org/html/2607.02745" target="_blank" rel="noopener noreferrer">HTML ↗</a> · <a href="https://doi.org/10.48550/arXiv.2607.02745" target="_blank" rel="noopener noreferrer">DOI: 10.48550/arXiv.2607.02745 ↗</a></p>
+
+<p data-lang="zh"><a href="https://arxiv.org/abs/2607.02745" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a> · <a href="https://arxiv.org/pdf/2607.02745" target="_blank" rel="noopener noreferrer">PDF ↗</a> · <a href="https://arxiv.org/html/2607.02745" target="_blank" rel="noopener noreferrer">HTML 版 ↗</a> · <a href="https://doi.org/10.48550/arXiv.2607.02745" target="_blank" rel="noopener noreferrer">DOI: 10.48550/arXiv.2607.02745 ↗</a></p>
 
 <hr />
 
@@ -64,13 +68,13 @@ eyebrow_zh: "研究项目 · 论文定稿中"
 
 <ol data-lang="en">
   <li><strong>Dilute limit reproduces one-way accumulation.</strong> When swimmers are dilute, accumulation on attracting LCS is strongest when swimming speed matches flow speed — recovering the mobility-sensitive selective accumulation that one-way-coupled simulations predicted at the <em>A. salina</em> aspect ratio.</li>
-  <li><strong>High loading suppresses accumulation.</strong> As N grows, this accumulation is <strong>progressively suppressed until it vanishes</strong> — a <strong>collective effect</strong> that no single-swimmer model can produce, providing direct experimental evidence that one-way coupling fails at finite density.</li>
+  <li><strong>High loading suppresses mobility-selective accumulation.</strong> As N grows, accumulation on the LCS persists but its <strong>mobility selectivity is progressively lost</strong> — a <strong>collective effect</strong> that no single-swimmer model can produce, providing direct experimental evidence that one-way coupling fails at finite density.</li>
   <li><strong>The back-reaction is two-sided and regime-dependent (non-monotonic).</strong> The swimmers' feedback on the flow itself has two faces: under <strong>weak forcing</strong> the population <strong>disrupts</strong> the attracting-LCS network and scatters the cellular flow's topological critical points; under <strong>strong forcing</strong> the population instead <strong>reorganizes and reinforces</strong> the flow skeleton. The temporal stability of the skeleton therefore varies <strong>non-monotonically</strong> in both N and E, and the "most stable" condition <strong>shifts systematically</strong> across the (N, E) plane (as E increases the optimal N moves up; as N increases the optimal E moves up).</li>
 </ol>
 
 <ol data-lang="zh">
   <li><strong>稀疏极限下重现单向聚集。</strong> 当游动者稀疏时，吸引型 LCS 上的聚集在游动速度与流动速度相匹配时最强——重现了单向耦合模拟在 <em>A. salina</em> 长径比下所预测的、对迁移率敏感的选择性聚集。</li>
-  <li><strong>高负载抑制聚集。</strong> 随着 N 增大，这种聚集被<strong>逐步抑制直至消失</strong>——这是任何单游动者模型都无法给出的<strong>集体效应</strong>，为单向耦合在有限密度下失效提供了直接的实验证据。</li>
+  <li><strong>高负载抑制迁移率选择性聚集。</strong> 随着 N 增大，LCS 上的聚集仍然存在，但其<strong>迁移率选择性逐步丧失</strong>——这是任何单游动者模型都无法给出的<strong>集体效应</strong>，为单向耦合在有限密度下失效提供了直接的实验证据。</li>
   <li><strong>反作用是双面的，并且依赖于区间（非单调）。</strong> 游动者对流动本身的反馈有两副面孔：在<strong>弱驱动</strong>下，群体会<strong>破坏</strong>吸引型 LCS 网络，并打散胞状流动的拓扑临界点；而在<strong>强驱动</strong>下，群体反而会<strong>重组并强化</strong>流动骨架。因此骨架的时间稳定性在 N 和 E 两个方向上都呈<strong>非单调</strong>变化，“最稳定”的条件在 (N, E) 平面上<strong>系统性地移动</strong>（E 增大时，最优的 N 上移；N 增大时，最优的 E 上移）。</li>
 </ol>
 

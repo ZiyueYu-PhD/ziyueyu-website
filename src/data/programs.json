@@ -15,18 +15,18 @@
     "pdf": null
   },
   {
-    "type": "Finalizing",
-    "type_zh": "定稿中",
-    "title": "Two-Way Coupling in Active Suspensions Suppresses Particle Accumulation and Induces Non-Monotonic Flow Stabilization",
-    "title_zh": "活性悬浮液中的双向耦合抑制颗粒聚集并诱导非单调的流动稳定化",
-    "authors": "Z. Yu, M. Wu, and L. Fang",
-    "venue": "Manuscript being finalized · Physical Review Fluids",
+    "type": "Submitted",
+    "type_zh": "已投稿",
+    "title": "Two-Way Coupling in Active Suspensions Suppresses Mobility-Selective Accumulation and Induces Non-Monotonic Flow Stabilization",
+    "title_zh": "活性悬浮液中的双向耦合抑制迁移率选择性聚集并诱导非单调的流动稳定化",
+    "authors": "Z. Yu, A. M. Wu, and L. Fang",
+    "venue": "Submitted to Physical Review Fluids · arXiv:2607.02745 [physics.flu-dyn]",
     "year": "2026",
-    "summary": "Across 85 experiments with live Artemia salina swimmers in an electromagnetically driven cellular flow, finite swimmer loading suppresses the LCS accumulation predicted by one-way coupling, and the swimmers' back-reaction can either disrupt or — a previously unreported effect — reinforce the flow's transport skeleton, yielding a non-monotonic stability phase diagram in swimmer number × forcing strength.",
-    "summary_zh": "在 85 组以活体丰年虾（Artemia salina）为游动者、电磁驱动的胞状流动实验中，有限的游动者负载抑制了单向耦合所预测的 LCS 聚集；游动者的反作用既可能破坏、也可能——一种此前未见报道的效应——强化流动的输运骨架，从而在“游动者数量 × 驱动强度”平面上给出一个非单调的稳定性相图。",
-    "link": null,
+    "summary": "Experiments with live Artemia salina swimmers in an electromagnetically driven quasi-2D cellular flow resolve both directions of the coupling. Dilute swarms accumulate on attracting LCS most strongly when swimming and flow speeds are comparable, but this mobility selectivity is progressively lost at higher density. In return, swarms generally disrupt the LCS — yet under stronger forcing a moderate number of swimmers stabilizes them, a non-monotonic effect not reported before.",
+    "summary_zh": "以活体丰年虾（Artemia salina）为游动者，在电磁驱动的准二维胞状流动中同时考察耦合的两个方向。稀疏的虾群在游动速度与流动速度相当时最强烈地聚集在吸引型 LCS 上，但随着密度升高，这种迁移率选择性逐渐丧失。反过来，虾群通常会破坏 LCS——然而在较强驱动下，适量的游动者反而会使其稳定，这是一种此前未见报道的非单调效应。",
+    "link": "https://arxiv.org/abs/2607.02745",
     "detail": "/work/active-suspensions",
-    "pdf": null
+    "pdf": "https://arxiv.org/pdf/2607.02745"
   },
   {
     "type": "In Preparation",
@@ -78,6 +78,20 @@
     "summary": "Applies the coarse-graining / tensor-geometry cascade framework to real atmospheric wind fields, computing the scale-to-scale energy flux and enstrophy flux in ERA5 850 hPa winds for super typhoons (Haiyan, Bavi).",
     "summary_zh": "把粗粒化 / 张量几何的级串分析框架应用到真实大气风场，利用 ERA5 850 hPa 风场计算超强台风（海燕、巴威）中的跨尺度能量通量与拟涡能通量。",
     "link": null,
+    "pdf": null
+  },
+  {
+    "type": "Talk",
+    "type_zh": "会议报告",
+    "title": "Two-Way Coupling in Active Suspensions Suppresses Particle Accumulation and Induces Non-Monotonic Flow Stabilization",
+    "title_zh": "活性悬浮液中的双向耦合抑制颗粒聚集并诱导非单调的流动稳定化",
+    "authors": "Z. Yu and L. Fang",
+    "venue": "79th Annual Meeting of the APS Division of Fluid Dynamics, Orlando, FL",
+    "year": "2026",
+    "summary": null,
+    "summary_zh": null,
+    "link": null,
+    "abstract": "https://dfd-meeting.aps.org/dfd/2026/events/A12/9",
     "pdf": null
   },
   {
