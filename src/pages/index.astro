@@ -109,58 +109,84 @@ const latestNews = [...news]
           <p data-lang="en">
             I am a Ph.D. candidate in Civil and Environmental Engineering at the
             University of Pittsburgh, working with
-            <a href="https://www.leifang.org/team" target="_blank" rel="noopener noreferrer">Prof. Lei Fang</a>.
-            My research focuses on turbulence in the weak-inertia regime — flows where
-            inertia is nearly gone, yet multiscale transport stubbornly persists.
+            <a href="https://www.leifang.org/team" target="_blank" rel="noopener noreferrer">Prof. Lei Fang</a>
+            (I passed my qualifying exam in January 2026). I study how flows move energy,
+            enstrophy, and material across scales when inertia is weak — the regime where
+            textbook turbulence should not exist, yet multiscale transport stubbornly persists.
           </p>
           <p data-lang="zh">
-            我是匹兹堡大学土木与环境工程系的博士研究生，导师是
-            <a href="https://www.leifang.org/team" target="_blank" rel="noopener noreferrer">方磊 教授</a>。
-            我的研究聚焦于弱惯性区间的湍流——在这类流动中，惯性几乎消失，多尺度输运却依然顽固地存在。
+            我是匹兹堡大学土木与环境工程系的博士候选人，导师是
+            <a href="https://www.leifang.org/team" target="_blank" rel="noopener noreferrer">方磊 教授</a>（2026 年 1 月通过博士资格考试）。
+            我研究在惯性很弱的情况下，流动如何在不同尺度之间输运能量、拟涡能和物质——按教科书的说法，这个区间里本不该有湍流，
+            多尺度输运却依然顽固地存在。
           </p>
           <p data-lang="en">
-            I study low-Reynolds-number turbulence, Lagrangian coherent structures
-            (LCS), active-matter–flow interactions, and scale-to-scale energy transfer
-            in quasi-two-dimensional flows, combining laboratory experiments
-            (3D particle tracking velocimetry, electromagnetically forced flows) with
-            custom spectral and Lagrangian diagnostics. A recurring theme in my work is
-            that the <em>geometry</em> of a flow — how its stress and strain-rate
-            tensors align — can carry as much physics as its energy, and that carefully
-            controlling that geometry lets turbulence-like transport emerge in places it
-            was never expected.
+            Most of my work happens on an electromagnetically driven thin-layer flow in our
+            lab, measured with particle tracking. In my
+            <a href="/work/tensor-geometry"><em>Journal of Fluid Mechanics</em> paper (2026)</a>,
+            I showed that turbulence-grade spectral energy transfer does not need inertia:
+            small, directional perturbations that align the stress and strain-rate tensors
+            amplify the scale-to-scale energy flux by up to ~300× at Re ~ O(1). In
+            <a href="/work/active-suspensions">a second study</a>, now under review at
+            <em>Physical Review Fluids</em>, I added live brine shrimp to the same flow and
+            resolved both directions of the coupling at once — how the flow's Lagrangian
+            coherent structures gather the swimmers, and how the swarm in turn disrupts or,
+            surprisingly, stabilizes those structures.
           </p>
           <p data-lang="zh">
-            我研究低雷诺数湍流、拉格朗日拟序结构（LCS）、活性物质与流动的相互作用，以及准二维流动中尺度间的能量传递；
-            方法上把实验室实验（三维粒子追踪测速、电磁驱动流动）与自己开发的谱分析和拉格朗日诊断工具结合起来。
-            我工作中反复出现的一个主题是：流动的 <em>几何结构</em>——它的应力张量与应变率张量如何对齐——
-            所承载的物理不亚于它的能量；而精细地调控这种几何结构，能让类湍流的输运在人们从未预期的地方出现。
+            我的大部分工作都在实验室的电磁驱动薄层流动平台上完成，用粒子追踪来测量。在
+            <a href="/work/tensor-geometry">发表于 <em>Journal of Fluid Mechanics</em>（2026）的论文</a>中，
+            我证明了达到湍流量级的谱能量传递并不需要惯性：用微小的方向性扰动让应力张量与应变率张量对齐，
+            就能在 Re ~ O(1) 时把跨尺度能量通量放大最多约 300 倍。在
+            <a href="/work/active-suspensions">第二项研究</a>（已投稿 <em>Physical Review Fluids</em>）中，
+            我把活体丰年虾放进同一个流动里，同时解析了耦合的两个方向：流动的拉格朗日拟序结构如何聚集游动者，
+            而虾群又如何反过来破坏——或者出人意料地稳定——这些结构。
           </p>
           <p data-lang="en">
-            I came to fluid mechanics from a mechanical and aerospace engineering
-            background at the Southern University of Science and Technology, where I
-            worked with Prof. Hongyan Yuan. That path — from solids and computation
-            toward the physics of flows — shaped how I like to work: build the
-            experiment, measure it carefully, and let the structure in the data tell the
-            story rather than the other way around.
+            My current projects push these ideas outward: decomposing the enstrophy flux to
+            separate measurement artifacts from genuine cross-scale transfer; tracking
+            swimming shrimp in three dimensions (Shake-the-Box) alongside OpenFOAM simulations
+            to look for activity-driven inverse cascades; measuring how a background flow
+            amplifies the small-scale stress stirred up by a rod array; and carrying the same
+            cascade diagnostics from the tank to the atmosphere, in ERA5 winds of super
+            typhoons. The thread running through all of it is that a flow's
+            <em>geometry</em> — how its tensors align — can carry as much physics as its
+            energy.
           </p>
           <p data-lang="zh">
-            我从南方科技大学的机械与航空航天工程背景走进流体力学，本科期间跟随 袁鸿雁 教授做研究。
+            目前的几个项目把这些想法继续向外推：分解拟涡能通量，把测量伪像与真正的跨尺度传递区分开；
+            用三维粒子追踪（Shake-the-Box）跟踪游动的丰年虾，并结合 OpenFOAM 模拟，寻找由活性驱动的逆向级串；
+            测量背景流如何放大杆阵搅动出的小尺度应力；以及把同一套级串诊断方法从水槽搬到大气，用于超强台风的 ERA5 风场。
+            贯穿其中的一条主线是：流动的 <em>几何结构</em>——它的张量如何对齐——所承载的物理不亚于它的能量。
+          </p>
+          <p data-lang="en">
+            I came to fluid mechanics from mechanical and aerospace engineering at the
+            Southern University of Science and Technology, where I worked with
+            Prof. Hongyan Yuan. That path — from solids and computation toward the physics of
+            flows — shaped how I like to work: build the experiment, measure it carefully,
+            and let the structure in the data tell the story.
+          </p>
+          <p data-lang="zh">
+            我从南方科技大学的机械与航空航天工程专业走进流体力学，本科期间跟随 袁鸿雁 教授做研究。
             这条从固体力学与计算走向流动物理的路径，塑造了我喜欢的工作方式：亲手搭建实验、仔细测量，
-            让数据里的结构来讲述故事，而不是反过来。
+            让数据里的结构来讲述故事。
           </p>
           <p data-lang="en">
-            Alongside research, I have taught as a teaching assistant at Pitt for Fluid
-            Mechanics and for Engineering &amp; Sustainable Development, which earned me
-            the department's Teaching Assistant of the Year award. I find that explaining
-            an idea clearly is part of understanding it in the first place.
+            I have presented this work at the APS Division of Fluid Dynamics meetings in
+            Houston (2025) and Orlando (2026). At Pitt I have been a teaching assistant for
+            Fluid Mechanics and for Engineering &amp; Sustainable Development, which earned me
+            the department's Teaching Assistant of the Year award, and I enjoy showing
+            visiting high-school students around the lab — explaining an idea clearly is
+            part of understanding it.
           </p>
           <p data-lang="zh">
-            在科研之外，我在匹兹堡大学担任过助教，教授流体力学以及工程与可持续发展课程，并因此获得了系里的
-            年度最佳助教 奖。我发现，把一个想法讲清楚，本身就是真正理解它的一部分。
+            我在美国物理学会流体力学分会年会上报告过这些工作（2025 年休斯敦、2026 年奥兰多）。在匹兹堡大学，
+            我担任过流体力学以及工程与可持续发展课程的助教，并获得了系里的 年度最佳助教 奖；
+            我也很喜欢带来访的高中生参观实验室——把一个想法讲清楚，本身就是理解它的一部分。
           </p>
           <p data-lang="en">
-            Outside the lab, I enjoy photography — you'll find some of my photos
-            around this site — and tinkering with hardware of all kinds.
+            Outside the lab, I enjoy photography — you'll find some of my photos around this
+            site — and tinkering with hardware of all kinds.
           </p>
           <p data-lang="zh">
             实验室之外，我喜欢摄影——你会在这个网站的各处看到我拍的一些照片——也喜欢捣鼓各种硬件。
@@ -174,14 +200,14 @@ const latestNews = [...news]
             </figcaption>
           </figure>
           <ul class="about-facts" data-lang="en">
-            <li><strong>Position</strong><span>Ph.D. Candidate, Civil &amp; Environmental Engineering</span></li>
+            <li><strong>Position</strong><span>Ph.D. Candidate, Civil &amp; Environmental Engineering (QE passed Jan 2026)</span></li>
             <li><strong>University</strong><span>University of Pittsburgh</span></li>
             <li><strong>B.Eng.</strong><span>Mechanical &amp; Aerospace Engineering, SUSTech (2020–2024)</span></li>
             <li><strong>Location</strong><span>Pittsburgh, PA, USA</span></li>
             <li><strong>Email</strong><span><a href="mailto:yuziyue20020619@outlook.com">yuziyue20020619@outlook.com</a></span></li>
           </ul>
           <ul class="about-facts" data-lang="zh">
-            <li><strong>职位</strong><span>土木与环境工程博士研究生</span></li>
+            <li><strong>职位</strong><span>土木与环境工程博士候选人（2026 年 1 月通过资格考试）</span></li>
             <li><strong>学校</strong><span>匹兹堡大学</span></li>
             <li><strong>本科</strong><span>机械与航空航天工程，南方科技大学（2020–2024）</span></li>
             <li><strong>所在地</strong><span>美国宾夕法尼亚州匹兹堡</span></li>
