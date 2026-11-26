@@ -206,7 +206,12 @@ const latestNews = [...news]
         {programs.map((item) => {
           const status = item.type.replace(/\s+/g, "-").toLowerCase();
           return (
-          <article class={`prog-item status-${status}`}>
+          <article class={`prog-item status-${status}${item.cover ? " has-cover" : ""}`}>
+            {item.cover && (
+              item.detail
+                ? <a class="prog-cover" href={item.detail} tabindex="-1" aria-hidden="true"><video src={item.cover} poster={item.cover.replace(/\.mp4$/, ".jpg")} style={item.cover_pos ? `object-position:${item.cover_pos}` : undefined} muted loop playsinline preload="none" data-autoplay-visible></video></a>
+                : <div class="prog-cover" aria-hidden="true"><video src={item.cover} poster={item.cover.replace(/\.mp4$/, ".jpg")} style={item.cover_pos ? `object-position:${item.cover_pos}` : undefined} muted loop playsinline preload="none" data-autoplay-visible></video></div>
+            )}
             <span class={`prog-badge badge-${status}`}>
               <span data-lang="en">{item.type}</span><span data-lang="zh">{item.type_zh ?? item.type}</span>
             </span>

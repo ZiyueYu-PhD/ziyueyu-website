@@ -1,5 +1,41 @@
 [
   {
+    "id": 82,
+    "src": "/photos/photo-82.jpg",
+    "width": 1600,
+    "height": 900,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Academic & Research",
+    "caption": "2026 — APS DFD in Orlando, a selfie at the venue"
+  },
+  {
+    "id": 83,
+    "src": "/photos/photo-83.jpg",
+    "width": 1600,
+    "height": 1068,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Academic & Research",
+    "caption": "The lab — the 2D thin-layer flow apparatus behind my JFM paper"
+  },
+  {
+    "id": 84,
+    "src": "/photos/photo-84.jpg",
+    "width": 1600,
+    "height": 909,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Academic & Research",
+    "caption": "2026 summer — showing high-school students around our lab"
+  },
+  {
+    "id": 85,
+    "src": "/photos/photo-85.jpg",
+    "width": 1600,
+    "height": 1116,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Life & Friends",
+    "caption": "2026 — APS DFD, dinner with my former teachers"
+  },
+  {
     "id": 74,
     "src": "/photos/photo-74.jpg",
     "width": 1280,
@@ -187,5 +223,32 @@
     "period": "2024 – Now · Ph.D. at Pittsburgh",
     "category": "Academic & Research",
     "caption": "PhD years — working at school until 3 a.m."
+  },
+  {
+    "id": 86,
+    "src": "/photos/photo-86.jpg",
+    "width": 1600,
+    "height": 1068,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Academic & Research",
+    "caption": "The lab — lighting rig over the 2D flow apparatus"
+  },
+  {
+    "id": 87,
+    "src": "/photos/photo-87.jpg",
+    "width": 1600,
+    "height": 1020,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Photography & Travel",
+    "caption": "Pitt campus under a big blue sky"
+  },
+  {
+    "id": 88,
+    "src": "/photos/photo-88.jpg",
+    "width": 899,
+    "height": 1600,
+    "period": "2024 – Now · Ph.D. at Pittsburgh",
+    "category": "Life & Friends",
+    "caption": "2026 — catching up with former teachers around APS DFD"
   }
 ]

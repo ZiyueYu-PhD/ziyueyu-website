@@ -14,6 +14,14 @@ eyebrow_zh: "研究项目 · 已发表于 Journal of Fluid Mechanics"
 
 <p data-lang="zh"><strong>Ziyue Yu, Xinyu Si, Lei Fang</strong> — 已发表于 <em>Journal of Fluid Mechanics</em>（2026）· <a href="https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/tensorgeometryactivated-spectral-energy-transfer-at-reynolds-numbers-of-order-unity-in-twodimensional-flows/8A114D1CE7A6748D458A5E8E3E61BE7A" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></p>
 
+<figure class="hero-video">
+  <video src="/media/tensor-geometry/cellular.mp4" poster="/media/tensor-geometry/cellular.jpg" muted loop playsinline preload="none" data-autoplay-visible></video>
+  <div class="pair-labels"><span><span data-lang="en">Cellular flow · unperturbed</span><span data-lang="zh">胞状流 · 无扰动</span></span><span><span data-lang="en">Cellular flow · rod-array perturbation</span><span data-lang="zh">胞状流 · 杆阵扰动</span></span></div>
+  <video src="/media/tensor-geometry/shear.mp4" poster="/media/tensor-geometry/shear.jpg" muted loop playsinline preload="none" data-autoplay-visible style="margin-top:18px"></video>
+  <div class="pair-labels"><span><span data-lang="en">Shear flow · unperturbed</span><span data-lang="zh">剪切流 · 无扰动</span></span><span><span data-lang="en">Shear flow · rod-array perturbation</span><span data-lang="zh">剪切流 · 杆阵扰动</span></span></div>
+  <figcaption><span data-lang="en">Measured tracer streaks (PTV) at Re ~ O(1). Left: the smooth, laminar base flows. Right: the same flows with the small, directional rod-array perturbation that aligns the stress and strain-rate tensors and activates turbulence-grade inter-scale energy transfer. The blue shading marks these perturbed runs, where the activated transfer is an inverse (2D) energy cascade.</span><span data-lang="zh">Re ~ O(1) 下实测的示踪粒子轨迹（PTV）。左：平滑的层流基本流。右：加入小尺度、方向性的杆阵扰动后的同一流动——扰动使应力张量与应变率张量对齐，激活了达到湍流量级的跨尺度能量传递。蓝色底色标记这些扰动工况，其中被激活的是（二维）逆向能量级串。</span></figcaption>
+</figure>
+
 <hr />
 
 <h2 data-lang="en">1. Motivation</h2>
@@ -43,6 +51,13 @@ eyebrow_zh: "研究项目 · 已发表于 Journal of Fluid Mechanics"
 <p data-lang="en">where θ is the angle between the stretching directions of the stress and strain-rate tensors. This expression shows that the <strong>geometric alignment of the two tensors governs not only the direction of energy transfer, but also its magnitude</strong>. When θ &lt; π/4 energy flows toward large scales (inverse cascade); when θ &gt; π/4 it flows toward small scales; at θ = π/4 there is no net flux. In ordinary low-Re flows, |S| and |τ| are small and θ tends toward π/4, so the energy flux nearly vanishes and the flow appears laminar. The key insight: applying a <strong>small, directionally biased perturbation</strong> (supplying an additional stress tensor τ) that aligns with the existing strain-rate field can "activate" this stress–strain-rate energy pathway at low Re, while the perturbation power stays small and the flow remains in the low-Re regime.</p>
 
 <p data-lang="zh">其中 θ 是应力张量与应变率张量拉伸方向之间的夹角。这一表达式表明，<strong>两个张量的几何对齐不仅决定了能量传递的方向，也决定了它的大小</strong>。当 θ &lt; π/4 时，能量流向大尺度（反向级串）；当 θ &gt; π/4 时，能量流向小尺度；当 θ = π/4 时，则没有净通量。在普通的低雷诺数流动中，|S| 和 |τ| 都很小，且 θ 趋向 π/4，因此能量通量几乎消失，流动呈现层流状态。关键的洞见在于：施加一个<strong>微小的、有方向偏置的扰动</strong>（即额外提供一个应力张量 τ），使其与已有的应变率场对齐，就能在低雷诺数下“激活”这条应力–应变率的能量通道，而扰动本身的功率仍然很小，流动也依旧保持在低雷诺数区间。</p>
+
+<figure class="flow-demo">
+  <div class="flow-stage square"><span class="flow-tag"><span data-lang="en">Interactive</span><span data-lang="zh">交互</span></span><canvas data-flow="tensor-dial" data-mode="interactive"></canvas></div>
+  <div class="flow-controls"></div>
+  <div class="flow-readout"></div>
+  <figcaption><span data-lang="en">Green: principal stretching direction of the large-scale strain rate S; orange: that of the small-scale stress τ. Drag θ (or let it sweep): since Π = −2|S||τ| cos 2θ, the transfer is largest in magnitude when the two tensors align (θ → 0), vanishes at 45°, and reverses sign beyond it.</span><span data-lang="zh">绿色：大尺度应变率 S 的主拉伸方向；橙色：小尺度应力 τ 的主拉伸方向。拖动 θ（或让它自动扫动）：由于 Π = −2|S||τ| cos 2θ，两个张量对齐时（θ → 0）传递最强，在 45° 时为零，超过 45° 后方向反转。</span></figcaption>
+</figure>
 
 <p data-lang="en"><strong>Experimental platform.</strong> An electromagnetically driven thin-layer flow: a layer of 14% NaCl brine (roughly 96.5 × 83.8 × 0.5 cm³) sits above a permanent-magnet array and is driven by the Lorentz force produced by the magnetic field and a DC current. Two large-scale base flows can be organized — a <strong>shear</strong> flow and a <strong>cellular</strong> flow — both with well-organized large-scale strain-rate structure.</p>
 

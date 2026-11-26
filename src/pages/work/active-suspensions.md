@@ -18,6 +18,11 @@ eyebrow_zh: "研究项目 · 已投稿 Physical Review Fluids"
 
 <p data-lang="zh"><a href="https://arxiv.org/abs/2607.02745" target="_blank" rel="noopener noreferrer">arXiv 摘要页 ↗</a> · <a href="https://arxiv.org/pdf/2607.02745" target="_blank" rel="noopener noreferrer">PDF ↗</a> · <a href="https://arxiv.org/html/2607.02745" target="_blank" rel="noopener noreferrer">HTML 版 ↗</a> · <a href="https://doi.org/10.48550/arXiv.2607.02745" target="_blank" rel="noopener noreferrer">DOI: 10.48550/arXiv.2607.02745 ↗</a></p>
 
+<figure class="hero-video">
+  <video src="/media/active-suspensions/hero.mp4" poster="/media/active-suspensions/hero.jpg" muted loop playsinline preload="none" data-autoplay-visible></video>
+  <figcaption><span data-lang="en">Measured, not simulated: attracting Lagrangian coherent structures (gold ridges of the FTLE field) in the electromagnetically driven cellular flow, with the live brine shrimp (green) swimming through it.</span><span data-lang="zh">实测数据，非模拟：电磁驱动胞状流中的吸引型拉格朗日拟序结构（FTLE 场的金色脊线），以及在其中游动的活体丰年虾（绿色）。</span></figcaption>
+</figure>
+
 <hr />
 
 <h2 data-lang="en">1. Motivation</h2>
@@ -91,6 +96,33 @@ eyebrow_zh: "研究项目 · 已投稿 Physical Review Fluids"
 <ol data-lang="zh" start="4">
   <li><strong>“强化”是一个新发现。</strong> 此前的模拟只报道过以破坏为主的反作用；本研究发现的对拟序结构的<strong>增强/稳定</strong>在以往文献中并无先例。这一变化在 FTLE 场和欧拉拓扑骨架中都能看到，表明它是结构性的改变，而非表面现象。</li>
 </ol>
+
+<h2 data-lang="en">Movies from the experiments</h2>
+
+<h2 data-lang="zh">实验影像</h2>
+
+<p data-lang="en">Selected supplemental movies (real measurements). They load and play when scrolled into view.</p>
+
+<p data-lang="zh">部分补充材料视频（真实测量数据），滚动到此处时自动加载播放。</p>
+
+<div class="media-grid">
+  <figure>
+    <video src="/media/active-suspensions/movie-s2.mp4" poster="/media/active-suspensions/movie-s2.jpg" muted loop playsinline preload="none" data-autoplay-visible></video>
+    <figcaption><span data-lang="en">Raw camera images: brine shrimp (orange outlines) swimming in still water.</span><span data-lang="zh">原始相机影像：丰年虾（橙色轮廓）在静水中游动。</span></figcaption>
+  </figure>
+  <figure>
+    <video src="/media/active-suspensions/movie-s3.mp4" poster="/media/active-suspensions/movie-s3.jpg" muted loop playsinline preload="none" data-autoplay-visible></video>
+    <figcaption><span data-lang="en">Attracting LCS (gold) on the FTLE field, with the swimmers and their recent tracks.</span><span data-lang="zh">FTLE 场上的吸引型 LCS（金色），叠加游动者及其近期轨迹。</span></figcaption>
+  </figure>
+  <figure class="wide">
+    <video src="/media/active-suspensions/movie-s5.mp4" poster="/media/active-suspensions/movie-s5.jpg" muted loop playsinline preload="none" data-autoplay-visible></video>
+    <figcaption><span data-lang="en">The transport skeleton across the (N, E) plane: forcing increases left → right, swimmer number top → bottom.</span><span data-lang="zh">输运骨架在 (N, E) 平面上的变化：驱动强度从左到右增大，游动者数量从上到下增多。</span></figcaption>
+  </figure>
+  <figure class="wide">
+    <video src="/media/active-suspensions/movie-s7.mp4" poster="/media/active-suspensions/movie-s7.jpg" muted loop playsinline preload="none" data-autoplay-visible></video>
+    <figcaption><span data-lang="en">Topological critical points extracted from the measured flow across the same conditions.</span><span data-lang="zh">在相同工况下，从实测流场中提取的拓扑临界点。</span></figcaption>
+  </figure>
+</div>
 
 <h2 data-lang="en">4. Conclusion and Outlook</h2>
 
